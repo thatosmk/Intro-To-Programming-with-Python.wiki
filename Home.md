@@ -3,4 +3,4 @@ Welcome to the Intro-To-Programming-with-Python wiki! This wiki is built over th
 
 # Table of Contents
 1. [Introdution](Introduction)
-2. [Getting Started](Python Programming: Getting started)
+2. [Getting Started](Python_Programming:_Getting_started)
